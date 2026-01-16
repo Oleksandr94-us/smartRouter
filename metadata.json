@@ -1,0 +1,7 @@
+{
+  "name": "SmartRouter Manager",
+  "description": "An intuitive, AI-powered router configuration and traffic monitoring tool designed for beginners to manage their home network easily.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
